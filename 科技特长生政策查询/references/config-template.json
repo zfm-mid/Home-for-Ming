@@ -1,0 +1,9 @@
+{
+  "api_key": "sk-your-deepseek-api-key",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "regions_file": "C:\\path\\to\\地区.txt",
+  "output_file": "C:\\path\\to\\政策.csv",
+  "progress_file": "C:\\path\\to\\进度.txt"
+}
